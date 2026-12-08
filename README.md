@@ -1,6 +1,6 @@
 ## Recyclable Inkscape Scripts
 
-These Inkscape scripts are for you to use them cycle after cycle!
+Here are some Inkscape scripts that automate work for you cycle after cycle!
 
 ### Contributing ♥
 Thanks for contributing! Feel free to open an Issue to suggest a script or a PR if you have one you're excited to share!
